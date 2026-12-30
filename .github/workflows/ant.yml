@@ -12,7 +12,7 @@ on:
 jobs:
   build:
 
-    runs-on: embody-2vcpu-ubuntu-2404
+    runs-on: embody-6vcpu-macos-latest
 
     steps:
     - uses: actions/checkout@v4
