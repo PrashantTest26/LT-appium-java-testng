@@ -1,0 +1,11 @@
+name: embody-test
+on:
+  push:
+    branches: [embody-test]
+jobs:
+  smoke:
+    runs-on: embody-2vcpu-ubuntu-2404
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - run: echo "Runner is $RUNNER_NAME" && uname -a && nproc && free -h
